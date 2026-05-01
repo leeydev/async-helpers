@@ -1,0 +1,16 @@
+{
+  "name": "async-helpers",
+  "version": "1.0.0",
+  "description": "Async utility functions for JavaScript",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": ["async", "promise", "utilities"],
+  "author": "leeydev",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
